@@ -1,2 +1,2 @@
-# MAIPU_REGINALDO_002D_05
+# 2026_2_MA_CAPSTONE_002D_GRUPO_05
 Repositorio para "Capstone" grupo 5.
